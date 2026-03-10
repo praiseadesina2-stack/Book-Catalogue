@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --beige: #CCAE8C;
+    --brick: #74372B;
+    --cream: #E2D3C1;
+    --charcoal: #0F0D0D;
+    --muted-brown: #907869;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: var(--beige);
+    color: var(--charcoal);
+    overflow-x: hidden;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--cream);
+    text-shadow: 0 3px 4px rgba(0,0,0,0.3);
+}
+
+.hero span { color: var(--brick); }
+
+.tagline {
+    margin-top: 10px;
+    font-size: 18px;
+    color: var(--charcoal);
+}
+
+.blob {
+    position: absolute;
+    z-index: -1;
+    opacity: 0.8;
+    
+}
+
+.blob1 {
+    width: 400px;
+    height: 400px;
+    top: -50px;
+    right: -80px;
+    background: var(--brick);
+    border-radius: 45% 60% 75% 35%;
+    animation: float 2s infinite ease-in-out alternate;
+}
+
+.blob2 {
+    width: 400px;
+    height: 400px;
+    bottom: -50px;
+    left: -80px;
+    background: var(--muted-brown);
+    border-radius: 45% 60% 35% 35%;
+    animation: float 1.5s infinite ease-in-out alternate-reverse;
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(20px); }
+}
+
+
+.dots {
+    width: 150px;
+    height: 150px;
+    background-image: radial-gradient(var(--charcoal) 15%, transparent 16%);
+    background-size: 13px 13px;
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    opacity: 0.15;
+}
+
+
+.form-section {
+    background: var(--cream);
+    padding: 50px 20px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 700px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.form-section h2 {
+    color: var(--brick);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.book-form {
+    display: grid;
+    gap: 20px;
+}
+
+.group label {
+    color: var(--charcoal);
+    font-weight: 550;
+}
+
+.group input,
+.group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: var(--beige);
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.group input:focus,
+.group textarea:focus {
+    background-color: var(--muted-brown);
+    color: white;
+    transform: scale(1.02);
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+
+.submit-btn {
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    background: var(--brick);
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--charcoal);
+    transform: scale(1.05);
+}
+
+.catalogue {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto 80px;
+}
+
+blockquote {
+    background: var(--cream);
+    padding: 25px;
+    border-left: 6px solid var(--brick);
+    border-radius: 10px;
+    font-style: italic;
+}
+
+cite {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: var(--brick);
+}

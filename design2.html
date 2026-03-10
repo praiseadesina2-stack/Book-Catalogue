@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osazuwa's Book Catalogue</title>
+    <link rel="stylesheet" href="design2.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1> <span>Book</span> Catalogue</h1>
+    <p class="tagline">Add new books to your collection</p>
+
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="dots"></div>
+</header>
+
+<section class="form-section">
+    <h2>Add a Book 📚</h2>
+
+    <form class="book-form">
+        <div class="group">
+            <label>Book Title</label>
+            <input type="text" placeholder="Enter book title" required>
+        </div>
+
+        <div class="group">
+            <label>Author</label>
+            <input type="text" placeholder="Enter author's name" required>
+        </div>
+
+        <div class="group">
+            <label>Genre</label>
+            <input type="text" placeholder="e.g. Spiritual, Finance">
+        </div>
+
+        <div class="group">
+            <label>Year</label>
+            <input type="number" placeholder="Year published">
+        </div>
+
+        <div class="group">
+            <label>Description</label>
+            <textarea placeholder="Short description..."></textarea>
+        </div>
+
+        <button class="submit-btn">Add to Catalogue</button>
+    </form>
+</section>
+
+<section class="catalogue">
+    <blockquote>
+    <span id="quote-text">
+        “If you don’t want to lose your place in the race, pay attention to reading.”
+    </span>
+    <cite id="quote-author">— Bishop David Oyedepo</cite>
+</blockquote>
+
+<script src="script.js"></script>
+
+</section>
+
+</body>
+</html>
